@@ -1,0 +1,11 @@
+L
+L
+throw L
+x
+throw Root
+x
+L
+throw R
+x
+stop
+
